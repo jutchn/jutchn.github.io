@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Justin Chen</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Justin Chen, software engineer. About three years on Amazon Aurora at AWS, now looking for my next role.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Newsreader:opsz,wght@6..72,400&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<div class="page">
+
+<header class="side" id="side">
+  <h1>Justin <br>Chen</h1>
+  <p class="intro">Software engineer. About three years on Amazon Aurora at AWS, now looking for my next role.</p>
+  <nav class="links" aria-label="Contact">
+    <a href="mailto:jutchn@gmail.com">Email</a>
+    <a href="assets/justin-chen-resume.pdf">Resume</a>
+    <a href="https://www.linkedin.com/in/jutchen">LinkedIn</a>
+    <a href="https://github.com/jutchn">GitHub</a>
+  </nav>
+
+  <section aria-labelledby="exp">
+    <h2 id="exp">Experience</h2>
+    <article>
+      <h3>Amazon Web Services</h3>
+      <p class="meta">Software Development Engineer, Aurora<br>2023 – 2026</p>
+      <ul>
+        <li>Designed the API that picks safe Aurora upgrades across 26 regions.</li>
+        <li>Automated certificate rotation, saving about a week each time.</li>
+        <li>Built storage recovery that cut orphaned resources by over 90%.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Amazon Web Services</h3>
+      <p class="meta">Software Development Engineer Intern, Aurora<br>2022</p>
+      <ul><li>Built a system that keeps sign-in credentials out of plaintext.</li></ul>
+    </article>
+    <article>
+      <h3>Rutgers Center of Alcohol Studies</h3>
+      <p class="meta">Research Assistant<br>2020 – 2022</p>
+      <ul><li>Built data pipelines and prediction models for brain scans from 1,100+ people.</li></ul>
+    </article>
+  </section>
+
+  <section aria-labelledby="edu">
+    <h2 id="edu">Education</h2>
+    <article>
+      <h3>Rutgers University</h3>
+      <p class="meta">B.S. Computer Engineering and Computer Science, minor in Mathematics<br>2023, summa cum laude</p>
+    </article>
+  </section>
+</header>
+
+<main id="work">
+  <h2 class="sr">Projects</h2>
+
+  <figure class="wide">
+    <div class="pic board"><img src="assets/board-off.jpg" width="560" height="560" alt="Painting of a climber mid-swing, one hand holding a yellow hold"></div>
+    <figcaption><h3>Board Off</h3><p>A climbing game scored by your phone's camera. More to come soon.</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="pic"><canvas id="ising" role="img" aria-label="A live Ising model: thousands of tiny magnets flipping and forming patches"></canvas></div>
+    <figcaption>
+      <h3><a href="https://github.com/tw-hu/IsingML">Ising model</a></h3>
+      <p>Neural networks that read temperature from magnets. This one is live.</p>
+      <div class="tools"><label for="temp">Temperature</label><input id="temp" type="range" min="2" max="6" step="0.05" value="3.85"><output id="tv" for="temp">3.85</output><button type="button" id="play">Pause</button></div>
+    </figcaption>
+  </figure>
+
+  <figure>
+    <div class="pic"><canvas id="motion" width="768" height="768" role="img" aria-label="Motion map of a person doing push-ups, yellow going down and purple coming up"></canvas></div>
+    <figcaption>
+      <h3><a href="https://github.com/jutchn/push-up-counter">Push-up counter</a></h3>
+      <p>Yellow is going down, purple is coming up. About 96% right on test frames.</p>
+      <div class="tools"><button type="button" id="mplay">Pause</button></div>
+    </figcaption>
+  </figure>
+
+  <figure>
+    <div class="pic brains"><img src="assets/brains.png" width="448" height="340" alt="Four views of a brain with some regions shaded yellow and orange, from our research poster"></div>
+    <figcaption><h3><a href="https://github.com/jutchn/Research/blob/main/aresty.pdf">Brain scan research</a></h3><p>With Jonathan Wang, made repeat scans match 120% better across 1,113 people.</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="pic digits"><img src="assets/digits.png" width="660" height="440" alt="Handwritten 3, 8 and 9 above blurrier copies rebuilt by a neural network"></div>
+    <figcaption><h3><a href="https://github.com/jutchn/NTK-Pattern-Recognition">What autoencoders learn</a></h3><p>Digits on top, a small network's memory of them below.</p></figcaption>
+  </figure>
+
+  <div class="three">
+    <figure>
+      <label class="pic words green" id="race"><span id="line">The birch canoe slid on the smooth planks.</span><input id="type" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type the sentence: The birch canoe slid on the smooth planks."></label>
+      <figcaption><h3><a href="https://github.com/jutchn/Voice-Racer">Voice Racer</a></h3><p id="speed" aria-live="polite">A typing test for your voice. Here, try it by hand.</p></figcaption>
+    </figure>
+    <figure>
+      <div class="pic words clay"><span><mark>How adorable,</mark> seniors trying to use computers!</span></div>
+      <figcaption><h3><a href="https://github.com/jutchn/NLP-PCL">Patronizing language</a></h3><p>A model that spots writing that talks down to people.</p></figcaption>
+    </figure>
+    <figure>
+      <div class="pic words blue"><span>Calculus textbook, lightly used.</span></div>
+      <figcaption><h3><a href="https://devpost.com/software/ruconnect">RUConnect</a></h3><p>A Rutgers marketplace four of us built in 24 hours.</p></figcaption>
+    </figure>
+  </div>
+
+  <section class="about" aria-labelledby="ab">
+    <img src="assets/cat.jpg" width="900" height="900" loading="lazy" alt="A cat's face made of melted plastic beads">
+    <div>
+      <h2 id="ab">A little about me</h2>
+      <p>I like problems with a lot of moving parts, and finding out what's really going wrong in them. Right now I'm building a climbing game, too.</p>
+      <p>Hiring? Write to me at <a href="mailto:jutchn@gmail.com">jutchn@gmail.com</a>.</p>
+    </div>
+  </section>
+</main>
+</div>
+<script src="js/ising.js"></script>
+<script src="js/pictures.js"></script>
+</body>
+</html>
